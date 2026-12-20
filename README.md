@@ -21,6 +21,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v2.30.1 | [`v2.30.1`](https://github.com/chainguard-actions/shaftoe-pi-coding-agent-action/tree/v2.30.1) | [`381f578`](https://github.com/shaftoe/pi-coding-agent-action/commit/381f578da466b8d2ef48f0fdb8a940f276fe4c3c) | [`HARDENING.md`](https://github.com/chainguard-actions/shaftoe-pi-coding-agent-action/blob/v2.30.1/HARDENING.md) |
 | v2.30.2 | [`v2.30.2`](https://github.com/chainguard-actions/shaftoe-pi-coding-agent-action/tree/v2.30.2) | [`c9c89dc`](https://github.com/shaftoe/pi-coding-agent-action/commit/c9c89dcabbf612ab2a528acfad8785a8075e22f3) | [`HARDENING.md`](https://github.com/chainguard-actions/shaftoe-pi-coding-agent-action/blob/v2.30.2/HARDENING.md) |
 | v2.31.0 | [`v2.31.0`](https://github.com/chainguard-actions/shaftoe-pi-coding-agent-action/tree/v2.31.0) | [`63671c4`](https://github.com/shaftoe/pi-coding-agent-action/commit/63671c46f45edadc66938a67fa13c590773f803f) | [`HARDENING.md`](https://github.com/chainguard-actions/shaftoe-pi-coding-agent-action/blob/v2.31.0/HARDENING.md) |
+| v2.32.0 | [`v2.32.0`](https://github.com/chainguard-actions/shaftoe-pi-coding-agent-action/tree/v2.32.0) | [`2b14959`](https://github.com/shaftoe/pi-coding-agent-action/commit/2b1495961882c5f9982dd4eeb379f89852261ad1) | [`HARDENING.md`](https://github.com/chainguard-actions/shaftoe-pi-coding-agent-action/blob/v2.32.0/HARDENING.md) |
 
 ## Privacy
 
