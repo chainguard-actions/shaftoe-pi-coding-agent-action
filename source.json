@@ -1,6 +1,21 @@
 {
   "owner": "shaftoe",
   "repo": "pi-coding-agent-action",
-  "version": "",
-  "url": "https://github.com/shaftoe/pi-coding-agent-action"
+  "version": "v2.32.0",
+  "commit_sha": "2b1495961882c5f9982dd4eeb379f89852261ad1",
+  "url": "https://github.com/shaftoe/pi-coding-agent-action",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "node_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/node-artifacts/shaftoe/pi-coding-agent-action/v2.32.0/sha256-3126dba94329e766476242021727a4c0dec2c118de10e2c5421079a62b8fce40.tar.gz",
+    "sha256": "3126dba94329e766476242021727a4c0dec2c118de10e2c5421079a62b8fce40",
+    "size_bytes": 31136026
+  },
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/shaftoe/pi-coding-agent-action/v2.32.0/sha256-9cb728960eed174bea44c52fa82c42f1dc1b8be6d58121144722be69199c6d4b.tar.gz",
+    "sha256": "9cb728960eed174bea44c52fa82c42f1dc1b8be6d58121144722be69199c6d4b",
+    "size_bytes": 3084937
+  }
 }
